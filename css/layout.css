@@ -1,0 +1,79 @@
+/* ============================================================
+   layout.css — 响应式布局（移动优先，断点：768px / 1024px）
+   ============================================================ */
+
+/* ── 导航布局（详细样式见 components.css .nav）── */
+/* 固定导航高度 64px，body 需留出对应顶部空间 */
+body {
+  padding-top: 64px;
+}
+
+/* ── About 区块布局 ── */
+.about__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .about__inner {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+  }
+
+  .about__image {
+    flex: 0 0 280px;
+  }
+
+  .about__content {
+    flex: 1;
+  }
+}
+
+/* ── Projects 网格布局 ── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ── Hero 布局 ── */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* ── Contact 布局 ── */
+.contact__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .contact__inner {
+    flex-direction: row;
+    justify-content: center;
+    gap: 4rem;
+    text-align: left;
+    align-items: flex-start;
+  }
+}

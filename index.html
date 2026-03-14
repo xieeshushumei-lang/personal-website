@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人简历</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav" role="navigation" aria-label="主导航">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">Portfolio</a>
+      <button class="nav__hamburger" id="hamburger-btn" aria-label="切换菜单" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu" role="list">
+        <li><a href="#hero" class="nav__link" data-section="hero">首页</a></li>
+        <li><a href="#about" class="nav__link" data-section="about">关于我</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">项目</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">联系我</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="section hero" aria-label="首页">
+    <div class="container">
+      <div class="hero__content">
+        <p class="hero__greeting">Hi, I'm</p>
+        <h1 class="hero__name">[Your Name]</h1>
+        <p class="hero__title">Full Stack Developer</p>
+        <p class="hero__bio">I build clean, performant web applications with a focus on great user experience.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section section--alt about" aria-label="关于我">
+    <div class="container">
+      <div class="about__inner">
+        <!-- 头像 -->
+        <div class="about__image">
+          <img
+            src="assets/avatar.jpg"
+            alt="个人头像"
+            class="about__avatar"
+            onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'280\' height=\'280\' viewBox=\'0 0 280 280\'%3E%3Crect width=\'280\' height=\'280\' fill=\'%23E2E8F0\'/%3E%3Ccircle cx=\'140\' cy=\'110\' r=\'50\' fill=\'%2394A3B8\'/%3E%3Cellipse cx=\'140\' cy=\'230\' rx=\'80\' ry=\'55\' fill=\'%2394A3B8\'/%3E%3C/svg%3E'"
+          />
+        </div>
+        <!-- 文字内容 -->
+        <div class="about__content">
+          <h2 class="about__title">关于我</h2>
+          <p class="about__bio">
+            我是一名热爱技术的全栈开发者，拥有多年 Web 开发经验，专注于构建高性能、可维护的现代化应用程序。
+            我擅长将复杂的业务需求转化为简洁优雅的技术方案，注重代码质量与用户体验的平衡。
+            在工作之余，我积极参与开源社区，持续学习新技术，保持对前沿趋势的敏锐洞察。
+            我相信好的软件不仅要功能完善，更要让使用者感到愉悦。
+          </p>
+          <!-- 技能标签 -->
+          <div class="about__skills" aria-label="技能列表">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">REST API</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects" aria-label="项目展示">
+    <div class="container">
+      <h2 class="projects__title">项目展示</h2>
+      <p class="projects__subtitle">来自 GitHub 的开源项目</p>
+      <div class="projects-grid" aria-live="polite" aria-label="项目列表"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact" aria-label="联系我">
+    <div class="container">
+      <div class="contact__inner">
+        <!-- 联系信息 -->
+        <div class="contact__info">
+          <h2 class="contact__title">联系我</h2>
+          <p class="contact__desc">有任何问题或合作意向，欢迎随时联系。</p>
+          <ul class="contact__list" aria-label="联系方式">
+            <li class="contact__item">
+              <i class="fas fa-envelope contact__icon" aria-hidden="true"></i>
+              <a href="mailto:[email]@example.com" class="contact__link">
+                [email]@example.com
+              </a>
+            </li>
+            <li class="contact__item">
+              <i class="fas fa-phone contact__icon" aria-hidden="true"></i>
+              <a href="tel:+8613800000000" class="contact__link">
+                +86 138 0000 0000
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 社交链接 -->
+        <div class="contact__social-wrap">
+          <h3 class="contact__social-title">社交平台</h3>
+          <div class="contact__social">
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact__social-link"
+              aria-label="GitHub"
+            >
+              <i class="fab fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact__social-link"
+              aria-label="LinkedIn"
+            >
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 版权声明 -->
+    <footer class="contact__footer" role="contentinfo">
+      <p class="contact__copyright">© 2024 [Your Name]. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- Scripts -->
+  <script src="js/nav.js"></script>
+  <script src="js/projects.js"></script>
+  <script>
+    initProjects('your-github-username');
+  </script>
+</body>
+</html>
